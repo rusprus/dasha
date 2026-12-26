@@ -9,10 +9,11 @@ npm install
 npm run dev
 ```
 
-Две страницы:
+Страницы:
 
 - http://localhost:5173/ — портфолио
 - http://localhost:5173/offer.html — продающий лендинг
+- http://localhost:5173/segments.html — карта сегментов ивента в Петербурге
 
 Сборка:
 

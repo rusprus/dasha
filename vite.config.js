@@ -14,6 +14,7 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         offer: fileURLToPath(new URL('./offer.html', import.meta.url)),
+        segments: fileURLToPath(new URL('./segments.html', import.meta.url)),
       },
     },
   },
